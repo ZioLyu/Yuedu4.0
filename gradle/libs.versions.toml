@@ -1,28 +1,28 @@
 [versions]
 
-kotlin = "2.3.0"
-ksp = "2.3.4"
+kotlin = "2.5.0"
+ksp = "2.3.16"
 agp = "8.13.2"
-appcompat = "1.7.1"
+appcompat = "1.8.0"
 colorpicker = "1.1.0"
-constraintlayout = "2.2.1"
-core = "1.17.0"
+constraintlayout = "2.2.2"
+core = "1.20.0"
 flexbox = "3.0.0"
-fragment = "1.8.9"
+fragment = "1.9.2"
 documentfile = "1.1.0"
 
-libarchive = "1.1.6"
-glide = "5.0.5"
-gson = "2.13.2"
+libarchive = "1.1.7"
+glide = "5.0.10"
+gson = "2.15.0"
 jsonPath = "2.10.0"
-jsoupxpath = "2.5.3"
-coroutines = "1.10.2"
+jsoupxpath = "2.5.5"
+coroutines = "1.11.0"
 liveeventbus = "1.8.14"
 markwon = "4.6.2"
-material = "1.13.0"
-media = "1.7.1"
+material = "1.14.0"
+media = "1.8.0"
 nanoHttpd = "2.3.1"
-okhttp = "5.3.2"
+okhttp = "5.5.1"
 preference = "1.2.1"
 quickChineseTransfer = "0.2.16"
 
@@ -31,29 +31,29 @@ desugar = "2.1.5"
 
 #kotlinxSerialization = "1.8.0"
 swiperefreshlayout = "1.2.0"
-collection = "1.5.0"
+collection = "1.7.0"
 
-zxingLite = "3.3.0"
+zxingLite = "3.5.0"
 
 #不要更新版本
 #noinspection NewerVersionAvailable
-hutool = "5.8.22"
+hutool = "5.8.48"
 
 #noinspection NewerVersionAvailable
-protobufJavalite = "4.26.1"
+protobufJavalite = "4.37.1"
 
 # issue #3811，不要更新版本，新版引入了一个破坏性变更（详见https://github.com/jhy/jsoup/pull/2017）
 # 若要升级请确保相关代码不会受此变更影响（如AnalyzeByJSoup.kt、JsoupXpath库等）
 #noinspection NewerVersionAvailable
-jsoup = "1.16.2"
+jsoup = "1.24.1"
 
 # 新版本使用了 Android 6 以下缺少的 Arrays.setAll 方法，导致进入阅读界面会崩溃
 #noinspection GradleDependency,NewerVersionAvailable
-commonsText = "1.13.1"
+commonsText = "1.15.0"
 
 # 新版本使用了 Android 8 以下无法编译的 VarHandle.compareAndExchange 方法
 #noinspection GradleDependency
-rhino = "1.8.1"
+rhino = "1.9.3"
 
 #noinspection GradleDependency,NewerVersionAvailable
 media3 = "1.8.0"
@@ -65,11 +65,11 @@ activity = "1.11.0"
 #noinspection GradleDependency
 lifecycle = "2.9.4"
 #noinspection GradleDependency
-room = "2.7.1"
+room = "2.8.5"
 #noinspection GradleDependency
-recyclerview = "1.2.0"
+recyclerview = "1.4.0"
 #noinspection GradleDependency
-viewpager2 = "1.0.0"
+viewpager2 = "1.1.0"
 #noinspection GradleDependency
 firebaseBom = "33.2.0"
 
@@ -79,7 +79,7 @@ activity-activity = { module = "androidx.activity:activity", version.ref = "acti
 activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activity" }
 activity-ktx = { module = "androidx.activity:activity-ktx", version.ref = "activity" }
 
-androidx-annotation = { group = "androidx.annotation", name = "annotation", version = "1.9.1" }
+androidx-annotation = { group = "androidx.annotation", name = "annotation", version = "1.11.0" }
 #androidx-annotation-experimental = { group = "androidx.annotation", name = "annotation-experimental", version = "1.3.1" }
 
 androidx-collection = { module = "androidx.collection:collection", version.ref = "collection" }
@@ -208,11 +208,11 @@ kotlin-sam = { id = "org.jetbrains.kotlin.plugin.sam.with.receiver", version.ref
 kotlin-lombok = { id = "org.jetbrains.kotlin.plugin.lombok", version.ref = "kotlin" }
 kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
 
-google-services = { id = "com.google.gms.google-services", version = "4.4.2" }
+google-services = { id = "com.google.gms.google-services", version = "4.6.0" }
 
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 room = { id = "androidx.room", version.ref = "room" }
 
 #protobuf = { id = "com.google.protobuf", version = "0.9.4" }
 
-download = { id = "de.undercouch.download", version = "5.6.0" }
+download = { id = "de.undercouch.download", version = "5.7.0" }
