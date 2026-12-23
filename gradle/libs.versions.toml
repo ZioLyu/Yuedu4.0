@@ -2,7 +2,7 @@
 
 kotlin = "2.3.0"
 ksp = "2.3.4"
-agp = "8.13.2"
+agp = "9.5.3"
 appcompat = "1.7.1"
 colorpicker = "1.1.0"
 constraintlayout = "2.2.1"
@@ -14,7 +14,7 @@ documentfile = "1.1.0"
 libarchive = "1.1.6"
 glide = "5.0.5"
 gson = "2.13.2"
-jsonPath = "2.10.0"
+jsonPath = "3.0.0"
 jsoupxpath = "2.5.3"
 coroutines = "1.10.2"
 liveeventbus = "1.8.14"
@@ -71,7 +71,7 @@ recyclerview = "1.2.0"
 #noinspection GradleDependency
 viewpager2 = "1.0.0"
 #noinspection GradleDependency
-firebaseBom = "33.2.0"
+firebaseBom = "35.3.0"
 
 [libraries]
 
