@@ -1,13 +1,15 @@
-# To get started with Dependabot version updates, you'll need to specify which
-# package ecosystems to update and where the package manifests are located.
-# Please see the documentation for all configuration options:
+# Dependabot 版本更新配置（降噪版）
+# 目标：保留依赖升级与安全补丁能力，但大幅减少分支/PR 数量
+# - 检查频率：monthly（由 weekly 放宽）
+# - 每个生态把依赖合并成单个分组 PR（不再一次开一堆零散 PR）
+# - 限制同时打开的 PR 数量
+# 全部配置项说明见：
 # https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
 
 version: 2
 registries:
   maven-google:
     type: maven-repository
-    # url: https://maven.google.com
     url: https://dl.google.com/dl/android/maven2/
     password: dummy
     username: dummy
@@ -23,23 +25,54 @@ registries:
     username: dummy
 
 updates:
+  # Android / Gradle 依赖
   - package-ecosystem: gradle
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
     registries: "*"
-    open-pull-requests-limit: 20
+    open-pull-requests-limit: 5
     groups:
-      kotlin_KSP:
+      # 把当前生态下所有依赖更新合并为一个 PR，显著降低噪音
+      gradle-all:
         patterns:
-          - "org.jetbrains.kotlin:*"
-          - "com.google.devtools.ksp"
-  # Maintain dependencies for GitHub Actions
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      # major 大版本单独成一个 PR，便于单独评估风险
+      gradle-major:
+        patterns:
+          - "*"
+        update-types:
+          - "major"
+
+  # GitHub Actions
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
+    open-pull-requests-limit: 3
+    groups:
+      actions-all:
+        patterns:
+          - "*"
+
+  # Web 前端（modules/web）npm 依赖
   - package-ecosystem: npm
     directory: "modules/web"
     schedule:
-      interval: "weekly"
+      interval: "monthly"
+    open-pull-requests-limit: 5
+    groups:
+      web-npm-all:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      web-npm-major:
+        patterns:
+          - "*"
+        update-types:
+          - "major"
